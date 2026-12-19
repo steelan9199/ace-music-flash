@@ -1,0 +1,4 @@
+{
+  "_readme": "复制本文件为 config.json，把 apiKey 填成你的 RunningHub API 密钥；也可以不建这个文件，改用环境变量 RUNNINGHUB_API_KEY（优先于本文件）。",
+  "apiKey": ""
+}
